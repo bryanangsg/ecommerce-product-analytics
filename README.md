@@ -29,12 +29,9 @@ Project/
 
 ## Setup & Reproduction
 
-**1. Clone the repository**
+**1. Download the project**
 
-```bash
-git clone <repository-url>
-cd <repository-name>
-```
+Click **Code → Download ZIP** on GitHub and extract the files.
 
 **2. Install Python dependencies**
 
