@@ -1,0 +1,4 @@
+month,monthly_revenue_usd,previous_month_revenue,revenue_growth
+2020-11-01,144260.0,,
+2020-12-01,160555.0,144260.0,11.3
+2021-01-01,57350.0,160555.0,-64.28
