@@ -3,6 +3,7 @@
 An end-to-end e-commerce analytics project using **Google BigQuery (SQL), Python and Tableau** to investigate customer purchasing behaviour, conversion funnels and revenue performance using Google's public GA4 sample dataset.
 
 **[View Interactive Tableau Dashboard](https://public.tableau.com/views/ecommerce_performance_dashboard/E-commercePerformanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+
 **[View Analytical Report](E-commerce%20Product%20Analytics%20Report.pdf)**
 
 ## Project Overview
